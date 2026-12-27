@@ -61,16 +61,18 @@ I'm a Computer Science student and Full Stack Developer focused on building mode
 
 ---
 
+
 ## GITHUB ANALYTICS
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=alokyadav-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alokyadav-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=alokyadav-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alokyadav-dev&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=alokyadav-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="75%" src="https://streak-stats.demolab.com?user=alokyadav-dev&theme=tokyonight&hide_border=true" />
 </p>
+
 
 ---
 
@@ -78,14 +80,6 @@ I'm a Computer Science student and Full Stack Developer focused on building mode
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alokyadav-dev&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
-</p>
-
----
-
-## CONTRIBUTION SNAKE
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/alokyadav-dev/alokyadav-dev/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 </p>
 
 ---

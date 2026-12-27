@@ -80,12 +80,6 @@ I'm a Computer Science student and Full Stack Developer focused on building mode
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alokyadav-dev&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
 </p>
 
-### Contribution Calendar
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/36BCF7/alokyadav-dev" width="100%" alt="GitHub Contribution Calendar" />
-</p>
-
 ---
 
 ## CONTRIBUTION SNAKE
